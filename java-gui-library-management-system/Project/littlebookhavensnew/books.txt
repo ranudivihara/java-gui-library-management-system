@@ -1,0 +1,6 @@
+Dune,Frank Herbert,Science Fiction,13.25
+The Great Gatsby,F. Scott Fitzgerald,Fiction,11.04
+The Da Vinci Code,Dan Brown,Mystery,12.75
+The Hobbit,J.R.R. Tolkien,Fantasy,18.75
+A Brief History of Time,Stephen Hawking,Science Fiction,20.15
+Harry Potter,J.K.Rowlling,Fantasy,20.08
